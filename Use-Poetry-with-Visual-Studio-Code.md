@@ -10,7 +10,7 @@ It will be like so:
 
 ![python venv path](https://i.imgur.com/6eplmd9.png)
 
-After that, restart VSCode, open a python file, and set your python environment to the one created with ADR:
+After that, restart VSCode, open any python file, and set your python environment to the one created with ADR:
 
 ![python venv setting](https://i.imgur.com/K5ADOZo.png)
 
